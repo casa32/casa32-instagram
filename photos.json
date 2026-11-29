@@ -594,5 +594,17 @@
   "used": null,
   "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_sofa_cushions.jpg",
   "story_used": "2026-11-28"
+ },
+ {
+  "id": "rp_kitchen_dining",
+  "desc": "객실 주방과 식탁, 펜던트 조명",
+  "source": "promo-library official/yanolja_pension/객실_20250423_680842a2c71867.24248055.jpg",
+  "sha256": "34baabd4f223ae2625d3efaf8c1f44a1fb03b4e6df09c963cdbb4ee5f727dea2",
+  "feed": null,
+  "story": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story/rp_kitchen_dining.jpg",
+  "quality": "medium",
+  "used": null,
+  "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_kitchen_dining.jpg",
+  "story_used": "2026-11-29"
  }
 ]
