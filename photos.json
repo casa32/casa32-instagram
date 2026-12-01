@@ -606,5 +606,17 @@
   "used": null,
   "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_kitchen_dining.jpg",
   "story_used": "2026-11-29"
+ },
+ {
+  "id": "rp_blog_living",
+  "desc": "넓은 거실 소파와 주방",
+  "source": "promo-library official/naver_blog/223645158356/010_IMG_2055.jpeg",
+  "sha256": "d91190b53c881198f09d97beb0fef981ce5428bac2e037613376f78af6bd0bd9",
+  "feed": null,
+  "story": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story/rp_blog_living.jpg",
+  "quality": "high",
+  "used": null,
+  "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_blog_living.jpg",
+  "story_used": "2026-12-01"
  }
 ]
