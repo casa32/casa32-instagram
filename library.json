@@ -465,6 +465,40 @@
     }
    ],
    "used": "2026-11-27"
+  },
+  {
+   "id": "pool-hours",
+   "desc": "인피니티풀 시간대별(블루아워/아침 김/노을/밤/야간 전경) + 저장·팔로우 카드",
+   "dir": "library/carousel/pool-hours",
+   "slides": [
+    {
+     "slide": "01.jpg",
+     "source": "casa32-review-photos:official/naver_blog/223553567057/000_IMG_1087.jpeg",
+     "sha256": "97022a831186b1fc49e4331286ac0ba29d55b93828b073cbfc487793278035e5"
+    },
+    {
+     "slide": "02.jpg",
+     "source": "casa32-review-photos:official/naver_blog/224483637220/001_casa32-gapyeong-heated-pool-02.jpg",
+     "sha256": "0c1c756b4a44b4ee966ac7bf00e6184e0ce94d1842c4b7d823e5ed0a73da00a3"
+    },
+    {
+     "slide": "03.jpg",
+     "source": "casa32-review-photos:official/naver_blog/224491546571/005_casa32-gapyeong-course-06.jpg",
+     "sha256": "edc923023ca98274bced5f8024005436c78624abed5bbfc6dddf9f64cbc4f75d"
+    },
+    {
+     "slide": "04.jpg",
+     "source": "casa32-review-photos:official/naver_blog/223553567057/016_IMG_1088.jpeg",
+     "sha256": "6ef5ec7d68274f9457588632b4c665b6c5034cdb916d007658323a6afe17d1bf"
+    },
+    {
+     "slide": "05.jpg",
+     "source": "casa32-review-photos:official/naver_blog/224483637220/005_casa32-gapyeong-heated-pool-06.jpg",
+     "sha256": "dcf9d4fbdaec26529706e58eaf5ceb75fad651a2a9e0142bf04d574f9ecef932"
+    }
+   ],
+   "used": "2026-12-01",
+   "season": "cold-season (dusk/night/steam)"
   }
  ],
  "reels": [
