@@ -536,6 +536,22 @@
    "cover": "library/reels/covers/snow-swim-01.jpg",
    "used": "2026-11-27",
    "season": "winter teaser (framed 지난겨울/올겨울도 곧)"
+  },
+  {
+   "id": "evening-routine-01",
+   "desc": "체크인 후 저녁 루틴: 블루아워 인피니티풀→객실 월풀→방 식탁→야간 풀 (15s photo reel)",
+   "file": "library/reels/evening-routine-01.mp4",
+   "clips": [
+    "casa32-review-photos:official/yanolja_resort/대표_20240927_66f6bd71599b70.76457903.jpg",
+    "casa32-review-photos:official/yanolja_pension/객실_20250423_680840a8b1a5e3.39702539.jpg",
+    "casa32-review-photos:official/yanolja_pension/객실_20250423_68083d8cbcf000.50492960.jpg",
+    "casa32-review-photos:official/yanolja_resort/대표_20240927_66f6bd71951b40.04541996.jpg"
+   ],
+   "cover": "library/reels/covers/evening-routine-01.jpg",
+   "used": "2026-12-01",
+   "media_id": "18130737083295801",
+   "season": "cold-season safe (night/interior)",
+   "note": "posted 1 day late (11-30 run failed on API error). Rejected: 130517240 night pool (many recognizable faces), Christmas promo clip (burned-in sticker + green lawn), 대표 66f6bd7199c2f0 (summer lawn/trees)."
   }
  ],
  "excluded": [
@@ -607,7 +623,7 @@
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
-  "last_reel": "2026-11-27",
-  "next_due": "2026-11-30"
+  "last_reel": "2026-12-01",
+  "next_due": "2026-12-04"
  }
 }
