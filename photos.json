@@ -618,5 +618,17 @@
   "used": null,
   "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_blog_living.jpg",
   "story_used": "2026-12-01"
+ },
+ {
+  "id": "rp_blog_twinbed",
+  "desc": "더블+싱글 침대 객실",
+  "source": "promo-library official/naver_blog/223645158356/013_IMG_2038.jpeg",
+  "sha256": "0901f680e1c1d84a921698b60bfee4c7b0107bc9760552c0e0318a1f2f5ac284",
+  "feed": null,
+  "story": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story/rp_blog_twinbed.jpg",
+  "quality": "high",
+  "used": null,
+  "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_blog_twinbed.jpg",
+  "story_used": "2026-12-02"
  }
 ]
