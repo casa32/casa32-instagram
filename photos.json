@@ -630,5 +630,17 @@
   "used": null,
   "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_blog_twinbed.jpg",
   "story_used": "2026-12-02"
+ },
+ {
+  "id": "rp_lamp_living",
+  "desc": "스탠드 조명 켠 거실 소파",
+  "source": "promo-library official/yanolja_resort/객실_20240927_66f6a03f9a0670.38161876.jpg",
+  "sha256": "0e10a892dfe580ba92e4923168ed2e613bc7c4724775907e8d29135303b69d9f",
+  "feed": null,
+  "story": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story/rp_lamp_living.jpg",
+  "quality": "medium",
+  "used": null,
+  "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_lamp_living.jpg",
+  "story_used": "2026-12-03"
  }
 ]
