@@ -499,6 +499,38 @@
    ],
    "used": "2026-12-01",
    "season": "cold-season (dusk/night/steam)"
+  },
+  {
+   "id": "terrace-bbq",
+   "used": "2026-12-04",
+   "slides": [
+    {
+     "slide": "01.jpg",
+     "source": "raw-casa-photos/photos/KakaoTalk_20241003_142232083_21.jpg",
+     "sha256": "ec08d97af126a679568c90c6f1cb6c4128d4fea2eb4f93219c77da9567244e1f"
+    },
+    {
+     "slide": "02.jpg",
+     "source": "raw-casa-photos/photos/KakaoTalk_20241003_142232083_03.jpg",
+     "sha256": "57f3102079c7451a083f036391f990fd9384a865320d0d422740673051214fa1"
+    },
+    {
+     "slide": "03.jpg",
+     "source": "raw-casa-photos/photos/KakaoTalk_20241003_142232083.jpg",
+     "sha256": "527e896e5b68bc5a1bcded7586cd187ae8065c620258b1e58e2651b203a35c7e"
+    },
+    {
+     "slide": "04.jpg",
+     "source": "raw-casa-photos/photos/KakaoTalk_20241003_142232083_12.jpg",
+     "sha256": "ca5ec3e1fae915f0f4ee3cfad506b2ef6cdcfc29579439b81e6ddec8b8a183a1"
+    },
+    {
+     "slide": "05.jpg",
+     "source": "raw-casa-photos/photos/KakaoTalk_20241003_142232083_01.jpg",
+     "sha256": "e723b261eaf6fedbb4a63986580bb9b8f8c8cd99fc29c0627a7593fdced43abb"
+    }
+   ],
+   "theme": "night terrace BBQ"
   }
  ],
  "reels": [
