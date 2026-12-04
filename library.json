@@ -619,6 +619,20 @@
    "media_id": "18130737083295801",
    "season": "cold-season safe (night/interior)",
    "note": "posted 1 day late (11-30 run failed on API error). Rejected: 130517240 night pool (many recognizable faces), Christmas promo clip (burned-in sticker + green lawn), 대표 66f6bd7199c2f0 (summer lawn/trees)."
+  },
+  {
+   "id": "late-checkout-01",
+   "desc": "평일 14시 레이트 체크아웃 (17.5s photo reel: 침대→안개 호수→김 나는 풀→침대 엔딩)",
+   "file": "library/reels/late-checkout-01.mp4",
+   "clips": [
+    "casa32-review-photos:official/naver_blog/223645158356/014_IMG_2039.jpeg",
+    "…/223645158356/006_IMG_2109.jpeg",
+    "…/223600035667/007_img04_02.jpg",
+    "…/223645158356/012_IMG_2045.jpeg"
+   ],
+   "cover": "library/reels/covers/late-checkout-01.jpg",
+   "used": "2026-12-04",
+   "season": "cold (fog, steam, interiors)"
   }
  ],
  "excluded": [
@@ -690,7 +704,7 @@
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
-  "last_reel": "2026-12-01",
-  "next_due": "2026-12-04"
+  "last_reel": "2026-12-04",
+  "next_due": "2026-12-07"
  }
 }
