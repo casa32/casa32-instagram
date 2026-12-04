@@ -642,5 +642,13 @@
   "used": null,
   "story_text": "https://raw.githubusercontent.com/casa32/casa32-instagram/main/story_text/rp_lamp_living.jpg",
   "story_used": "2026-12-03"
+ },
+ {
+  "id": "wt_collab02",
+  "desc": "눈 덮인 산 + 인피니티풀 (winter teaser)",
+  "source": "library/carousel/collab-winter/02.jpg",
+  "sha256": "2d391136b92ced15bb9574a8b8e3b3cb9854a823cdf8a6fc483ff9b8cb40a421",
+  "story_text": "지난겨울 이 풍경, 올해도 곧 옵니다. / 팔로우하시면 첫눈 소식 먼저 드릴게요",
+  "story_used": "2026-12-04"
  }
 ]

@@ -701,7 +701,12 @@
    "kind": "feed",
    "media": "library/carousel/winter-teaser/"
   },
-  "2026-11-27 (reel)"
+  "2026-11-27 (reel)",
+  {
+   "date": "2026-12-04",
+   "kind": "story",
+   "media": "story_text/wt_collab02.jpg"
+  }
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
