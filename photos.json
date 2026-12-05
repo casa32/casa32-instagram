@@ -650,5 +650,13 @@
   "sha256": "2d391136b92ced15bb9574a8b8e3b3cb9854a823cdf8a6fc483ff9b8cb40a421",
   "story_text": "지난겨울 이 풍경, 올해도 곧 옵니다. / 팔로우하시면 첫눈 소식 먼저 드릴게요",
   "story_used": "2026-12-04"
+ },
+ {
+  "id": "rp_blog_cafe",
+  "desc": "카페 내부 (육각 조명)",
+  "source": "casa32-review-photos:official/naver_blog/223600035667/006_img07_01.jpg",
+  "sha256": "6d20efa718cc3a33a5d2cd7b5a7bf306dec3627e6bc41420a14b63f7c1a39fb1",
+  "story_text": "커피는 카페에서, 수영은 그다음에. / 팔로우하시면 이벤트 소식 먼저 드려요",
+  "story_used": "2026-12-05"
  }
 ]
