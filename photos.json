@@ -658,5 +658,13 @@
   "sha256": "6d20efa718cc3a33a5d2cd7b5a7bf306dec3627e6bc41420a14b63f7c1a39fb1",
   "story_text": "커피는 카페에서, 수영은 그다음에. / 팔로우하시면 이벤트 소식 먼저 드려요",
   "story_used": "2026-12-05"
+ },
+ {
+  "id": "rp_rep_sunsetpool",
+  "desc": "노을 인피니티풀 + 객실동 불빛",
+  "source": "casa32-review-photos:official/yanolja_resort/대표_20240927_66f6bd718b4f30.02724214.jpg",
+  "sha256": "7ba53684249443413b10885ce719b9f67362ca29242d36c4233db8a79463be30",
+  "story_text": "해는 다섯 시에 지고, 수영장은 그대로 32도. / 팔로우해 두시면 이벤트 소식 먼저 드려요",
+  "story_used": "2026-12-06"
  }
 ]
