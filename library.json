@@ -634,6 +634,20 @@
    "used": "2026-12-04",
    "season": "cold (fog, steam, interiors)",
    "media_id": "18117117406877848"
+  },
+  {
+   "id": "frozen-lake-swim-01",
+   "desc": "지난겨울 얼어붙은 청평호 + 온수풀 수영 (16.2s): 수영→김→기포→풀/설산 엔딩",
+   "file": "library/reels/frozen-lake-swim-01.mp4",
+   "clips": [
+    "library/clips/collab-winter/03.mp4 @0-5.2",
+    "collab-winter/02.mp4 @2-6",
+    "collab-winter/05.mp4 @0-3.2",
+    "collab-winter/06.mp4 @0-3.8"
+   ],
+   "cover": "library/reels/covers/frozen-lake-swim-01.jpg",
+   "used": "2026-12-07",
+   "season": "winter (framed 지난겨울/올겨울)"
   }
  ],
  "excluded": [
@@ -706,11 +720,16 @@
    "date": "2026-12-04",
    "kind": "story",
    "media": "story_text/wt_collab02.jpg"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reel",
+   "media": "library/reels/frozen-lake-swim-01.mp4"
   }
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
-  "last_reel": "2026-12-04",
-  "next_due": "2026-12-07"
+  "last_reel": "2026-12-07",
+  "next_due": "2026-12-10"
  }
 }
