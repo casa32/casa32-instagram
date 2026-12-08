@@ -674,5 +674,14 @@
   "sha256": "9c3b49b42935e3714ac6b7e806202b87d034cd7fc5ae42982c4da709a137ac7e",
   "story_text": "오늘의 일정은 늦잠 하나뿐이에요. / 평일 홈페이지 예약 시 14시 체크아웃 / Follow for the next invite.",
   "story_used": "2026-12-08"
+ },
+ {
+  "id": "wt_swimsnow",
+  "desc": "수영복 차림 + 눈 덮인 산 + 인피니티풀 (지난겨울, collab clip 01 frame, face mosaic)",
+  "source": "library/clips/collab-winter/01.mp4 @1.4s",
+  "sha256": "edf1a57e30a3a5970f4de9c573cd918c74400dad8d021160fbc39d109648655b",
+  "story_text": "눈 덮인 산 앞에서 수영복? 물이 32도라서요. / 팔로우하시면 올겨울 소식 먼저 드려요",
+  "story_used": "2026-12-08",
+  "media_id": "18115278044623571"
  }
 ]
