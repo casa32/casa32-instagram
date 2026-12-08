@@ -666,5 +666,13 @@
   "sha256": "7ba53684249443413b10885ce719b9f67362ca29242d36c4233db8a79463be30",
   "story_text": "해는 다섯 시에 지고, 수영장은 그대로 32도. / 팔로우해 두시면 이벤트 소식 먼저 드려요",
   "story_used": "2026-12-06"
+ },
+ {
+  "id": "rp_warm_bedroom2",
+  "desc": "따뜻한 조명 침실",
+  "source": "casa32-review-photos:official/yanolja_resort/객실_20240927_66f6a327d95202.28775417.jpg",
+  "sha256": "9c3b49b42935e3714ac6b7e806202b87d034cd7fc5ae42982c4da709a137ac7e",
+  "story_text": "오늘의 일정은 늦잠 하나뿐이에요. / 평일 홈페이지 예약 시 14시 체크아웃 / Follow for the next invite.",
+  "story_used": "2026-12-08"
  }
 ]
