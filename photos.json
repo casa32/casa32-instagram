@@ -683,5 +683,12 @@
   "story_text": "눈 덮인 산 앞에서 수영복? 물이 32도라서요. / 팔로우하시면 올겨울 소식 먼저 드려요",
   "story_used": "2026-12-08",
   "media_id": "18115278044623571"
+ },
+ {
+  "id": "rp_steam_pool_1209",
+  "desc": "아침 김 오르는 인피니티풀, 맑은 하늘, 겨울 산",
+  "source": "blog/2026-11-heated-pool/casa32-gapyeong-heated-pool-02.jpg (branch claude/project-thread-el08j1)",
+  "sha256": "0c1c756b4a44b4ee966ac7bf00e6184e0ce94d1842c4b7d823e5ed0a73da00a3",
+  "story_used": "2026-12-09"
  }
 ]
