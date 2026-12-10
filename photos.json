@@ -690,5 +690,14 @@
   "source": "blog/2026-11-heated-pool/casa32-gapyeong-heated-pool-02.jpg (branch claude/project-thread-el08j1)",
   "sha256": "0c1c756b4a44b4ee966ac7bf00e6184e0ce94d1842c4b7d823e5ed0a73da00a3",
   "story_used": "2026-12-09"
+ },
+ {
+  "id": "raw_nightpool_logo",
+  "desc": "야간 인피니티풀 CASA 32 로고 (밝은 블루)",
+  "source": "raw-casa-photos/photos/KakaoTalk_20261113_140133340_17.jpg",
+  "sha256": "969972995298059eadd3456e7c251279bd55e90638f4277e670f0667d2eb97f5",
+  "story_text": "저녁 먹고 출발해도 돼요. 수영장은 밤 11시까지예요. / 팔로우하시면 이벤트 소식 먼저 드려요",
+  "story_used": "2026-12-10",
+  "note": "weather search returned no data; season-only copy"
  }
 ]
