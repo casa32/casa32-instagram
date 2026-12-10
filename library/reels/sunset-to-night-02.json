@@ -1,0 +1,42 @@
+{
+ "raw_root": "/mnt/project-files/instagram/raw-casa-photos/",
+ "segments": [
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20241118_164740144.mp4",
+   "start": 8.3,
+   "dur": 2.6,
+   "kor": "이 하늘,\n가평이에요.",
+   "pos": "high",
+   "zoom": 1.25,
+   "ax": 0.0,
+   "ay": 0.55
+  },
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20241118_164740144.mp4",
+   "start": 14.0,
+   "dur": 4.6,
+   "kor": "노을 보면서\n32도 물에 들어가요.",
+   "sub": "사계절 30~32°C 인피니티풀",
+   "pos": "high"
+  },
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20261113_130130367_1080p.mp4",
+   "start": 0.2,
+   "dur": 4.4,
+   "kor": "해 지면 불 켜지고\n밤 11시까지 열려 있어요.",
+   "pos": "high"
+  },
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20261113_130130367_1080p.mp4",
+   "start": 5.5,
+   "dur": 5.0,
+   "kor": "오늘 저녁,\n누구랑 오실래요?",
+   "sub": "팔로우해 두시면 이벤트 소식 먼저 드려요",
+   "pos": "high"
+  }
+ ]
+}

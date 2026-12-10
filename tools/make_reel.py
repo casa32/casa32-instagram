@@ -32,7 +32,8 @@ for k, s in enumerate(spec["segments"]):
     else:
         w, h = probe(src)
         if h >= w * 1.5:
-            base = f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{LOOK},fps=30[b];"
+            z = s.get("zoom", 1.0); cw, ch = int(1080 * z) // 2 * 2, int(1920 * z) // 2 * 2
+            base = f"[0:v]scale={cw}:{ch}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{s.get('ax', 0.5)}:(ih-1920)*{s.get('ay', 0.5)},{LOOK},fps=30[b];"
         else:
             base = (f"[0:v]split[x][y];[x]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.08[bgv];"
                     f"[y]scale=1080:-2,{LOOK}[fg];[bgv][fg]overlay=0:(H-h)/2-160,fps=30[b];")
