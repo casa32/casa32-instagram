@@ -565,6 +565,40 @@
    ],
    "theme": "연말 워크숍/단체 모임",
    "media_id": "18095145635216638"
+  },
+  {
+   "id": "winter-swim-checklist",
+   "desc": "지난겨울 얼어붙은 청평호 + 파란 온수풀 (밝은 톤), 올겨울 수영 유도 + 평일 14시 체크아웃 카드",
+   "dir": "library/carousel/winter-swim-checklist",
+   "slides": [
+    {
+     "slide": "01.jpg",
+     "source": "library/carousel/collab-winter/01.jpg",
+     "sha256": "0403fac835ffb9331dcdc1d5c108b7e3292f017a1fa076cf944dda69270b1d97"
+    },
+    {
+     "slide": "02.jpg",
+     "source": "library/carousel/collab-winter/05.jpg",
+     "sha256": "39747742c924ab7452018f2efcde5755f9d72a7d7131e71a300b48b12c0ac840"
+    },
+    {
+     "slide": "03.jpg",
+     "source": "library/carousel/collab-winter/06.jpg",
+     "sha256": "b58a4bb20f8902b08cf9098e06dda0e12c5081919a06ac80e7736b2c3a5aaf32"
+    },
+    {
+     "slide": "04.jpg",
+     "source": "library/carousel/collab-winter/04.jpg",
+     "sha256": "f7222c2aca74f65396edbfe231d5e71fdbe8183a5af366dac255481e5a8820c8"
+    },
+    {
+     "slide": "05.jpg",
+     "source": "library/carousel/collab-winter/03.jpg",
+     "sha256": "506449709f1c3e2d3cbca2f459f35e0326aa4eebebc075abe6c461f166a1fc08"
+    }
+   ],
+   "used": "2026-12-11",
+   "season": "winter teaser (framed 지난겨울/올겨울)"
   }
  ],
  "reels": [
@@ -779,6 +813,11 @@
    "date": "2026-12-08",
    "kind": "story",
    "media": "story_text/wt_swimsnow.jpg"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "feed",
+   "media": "library/carousel/winter-swim-checklist/"
   }
  ],
  "reel_schedule": {
