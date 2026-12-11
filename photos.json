@@ -699,5 +699,12 @@
   "story_text": "저녁 먹고 출발해도 돼요. 수영장은 밤 11시까지예요. / 팔로우하시면 이벤트 소식 먼저 드려요",
   "story_used": "2026-12-10",
   "note": "weather search returned no data; season-only copy"
+ },
+ {
+  "id": "rp_dec_bluepool",
+  "src": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2024-12-25_24_view.jpg",
+  "sha256": "15515796daa95270cf46860bbf726fef765d1728bad5fe7ff6779dbf2d8de461",
+  "story_used": "2026-12-11",
+  "note": "winter bare hills, blue pool, no snow; weather search failed -> season only"
  }
 ]
