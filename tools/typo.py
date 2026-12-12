@@ -60,7 +60,23 @@ def _plain(base, text, cy, size, col=(255, 255, 255, 255), edge=(92, 46, 18, 255
     for w, l in zip(ws, lens):
         d.text((x, cy), w, font=f, fill=col, stroke_width=max(3, size // 9), stroke_fill=edge, anchor="ls"); x += l + gap
     return base
-def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None):
+PALETTES = {  # fill, bubble edge  (user 2026-12-13: vary text colour to suit each photo/mood)
+    "orange": ((255, 138, 61), (92, 46, 18)), "lemon": ((255, 214, 64), (96, 62, 10)),
+    "sky": ((92, 190, 255), (18, 52, 104)), "mint": ((86, 222, 178), (10, 72, 60)),
+    "pink": ((255, 122, 164), (96, 28, 62)), "coral": ((255, 104, 88), (98, 30, 22))}
+def pick_palette(bg, seed=""):
+    """Choose a colour that suits the photo: warm photos get cool text, blue/cool photos warm text, neutral/snow gets pink/coral/orange."""
+    import colorsys, zlib
+    if bg is None: return "orange"
+    r, g, b = [c / 255 for c in bg.convert("RGB").resize((32, 32)).resize((1, 1), Image.BOX).getpixel((0, 0))]
+    h, s, v = colorsys.rgb_to_hsv(r, g, b)
+    if v < 0.28: opts = ["lemon", "sky", "orange"]
+    elif s < 0.16: opts = ["pink", "coral", "orange", "sky"]
+    elif 0.45 <= h <= 0.75: opts = ["orange", "lemon", "coral"]
+    elif h < 0.17 or h > 0.92: opts = ["sky", "mint", "lemon"]
+    else: opts = ["pink", "orange", "sky"]
+    return opts[zlib.crc32(seed.encode()) % len(opts)]
+def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None, palette=None):
     """Bubble title overlay (orange fill, white ring, brown edge, soft shadow) + plain 잘난체 sub/eng. Same API as before."""
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from bubble import bubble
@@ -69,13 +85,14 @@ def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None):
     lh = int(size * 1.22)
     block = (64 if eng else 0) + n * lh + (76 if sub else 0)
     y0 = {"low": int(H * 0.70) - block, "mid": (H - block) // 2, "high": int(H * 0.15), "bottom": int(H * 0.82) - block}[pos]
+    fill, edge = PALETTES[palette or os.environ.get("CASA_PALETTE") or pick_palette(bg, kor)]
     out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     veil = Image.new("L", (W, H), 0); ImageDraw.Draw(veil).rectangle((0, y0 - 60, W, y0 + block + 60), fill=45)
     out.putalpha(veil.filter(ImageFilter.GaussianBlur(90)))
     y = y0
     if eng: out = _plain(out, eng, y + 40, 32, W=W); y += 64
     for ln in lines:
-        y += lh; out = bubble(out, ln, _JAL, size, y - int(size * 0.18), W=W)
+        y += lh; out = bubble(out, ln, _JAL, size, y - int(size * 0.18), fill=fill, edge=edge, W=W)
     if sub: out = _plain(out, sub, y + 62, 36, W=W)
     _spaced(ImageDraw.Draw(out), "CASA 32", _f("CormorantGaramond.ttf", 30, 500), H - int(H * 0.11), 14, (255, 255, 255, 215), W)
     return out
