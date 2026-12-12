@@ -67,7 +67,16 @@ SLIDES = [  # (photo, eng, kor, sub, pos)
 ]
 
 JAL = "fonts/Jalnan.woff"
-def bub_lines(base, kor, cy, size, lh, **kw):
+# text color per photo mood (user 2026-12-13: vary colors to match photo/mood): (fill, ring, edge)
+PAL = {"bbq_set": ((255, 138, 61), (255, 255, 255), (92, 46, 18)),            # grill orange
+       "lounge_lakeview": ((90, 180, 240), (255, 255, 255), (22, 52, 92)),     # lake blue
+       "shrimp_cream_pasta": ((255, 200, 70), (255, 255, 255), (110, 70, 20)), # butter yellow
+       "seafood_tomato_pasta": ((238, 70, 55), (255, 255, 255), (90, 22, 14)), # tomato red
+       "ricotta_salad": ((120, 200, 90), (255, 255, 255), (34, 78, 30)),      # fresh green
+       "menu_board": ((255, 176, 60), (255, 255, 255), (96, 56, 16)),          # gold
+       "infinity_pool_2f": ((60, 170, 255), (255, 255, 255), (14, 46, 96))}    # pool blue
+def bub_lines(base, kor, cy, size, lh, n=None, **kw):
+    if n in PAL: kw.setdefault("fill", PAL[n][0]); kw.setdefault("ring", PAL[n][1]); kw.setdefault("edge", PAL[n][2])
     from bubble import bubble
     for i, ln in enumerate(kor.split("\n")): base = bubble(base, ln, JAL, size, cy + i * lh, **kw)
     return base
@@ -85,12 +94,12 @@ def slide_bubble(n, kor, sub, pos):
     if pos == "bottom":
         out = Image.new("RGB", (1080, 1350), IVORY); out.paste(fit(load(n), 1080, 990, *FOCUS.get(n, (0.5, 0.5))), (0, 0))
         cy = 1105 if nl == 2 else 1140
-        out = bub_lines(out, kor, cy, 74 if nl == 2 else 88, 96)
+        out = bub_lines(out, kor, cy, 74 if nl == 2 else 88, 96, n=n)
         out = plain(out, sub, cy + (nl - 1) * 96 + 92, 34, MUTED)
     else:
         out = Image.open(f"library/cafe/feed/{n}.jpg")
         cy = 125 if pos == "top" else 250
-        out = bub_lines(out, kor, cy, 72 if pos == "top" else 84, 104)
+        out = bub_lines(out, kor, cy, 72 if pos == "top" else 84, 104, n=n)
         out = plain(out, sub, cy + (nl - 1) * 104 + 84, 36, (255, 255, 255), shadow=True)
     return out.convert("RGB")
 

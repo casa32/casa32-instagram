@@ -31,7 +31,7 @@ for k, (n, fx, fy, eng, kor, sub, zd) in enumerate(SEG):
     big.save(f"{T}/i{k}.jpg", quality=95)
     bg = big.resize((1080, 1920))
     ov = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); nl = kor.count("\n") + 1
-    ov = B.bub_lines(ov, kor, 400, 96, 124)
+    ov = B.bub_lines(ov, kor, 400, 96, 124, n=n)
     if sub: ov = B.plain(ov, sub, 400 + (nl - 1) * 124 + 96, 42, (255, 255, 255), shadow=True)
     ov.save(f"{T}/o{k}.png")
     N = int(D * FPS)
