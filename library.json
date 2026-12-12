@@ -893,6 +893,23 @@
     "sha256": "c8fa3fbcb43cf3e9779e5c5410d66ed8a4993f91829e4acafd987aef9aab02f2",
     "people": "none"
    }
-  ]
+  ],
+  "launch": {
+   "dir": "library/cafe/launch-2026-12",
+   "stories": {
+    "used": "2026-12-13",
+    "media_ids": [
+     "18055343294619996",
+     "17958676737312279",
+     "17887877127629520"
+    ]
+   },
+   "carousel": {
+    "scheduled": "2026-12-13 13:00 KST"
+   },
+   "reel": {
+    "scheduled": "2026-12-14 12:00 KST"
+   }
+  }
  }
 }
