@@ -825,5 +825,74 @@
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
   "last_reel": "2026-12-10",
   "next_due": "2026-12-13"
+ },
+ "cafe": {
+  "note": "2층 레스토랑 CASA 32 RIVER & FIRE (owner upload 2026-12-12). Not in auto-post rotation; launch reel/story/carousel drafts await owner review.",
+  "added": "2026-12-12",
+  "items": [
+   {
+    "id": "bbq_set",
+    "desc": "치킨 바베큐 세트(시그니처) 77,000원",
+    "original": "library/cafe/original/bbq_set.jpg",
+    "feed": "library/cafe/feed/bbq_set.jpg",
+    "story": "library/cafe/story/bbq_set.jpg",
+    "sha256": "d0e5ebedab42a3550aa20a9c66bf12c442565f2d92b699c1648ad70673ce4c59",
+    "people": "none"
+   },
+   {
+    "id": "shrimp_cream_pasta",
+    "desc": "새우 크림 치즈 파스타 22,000원",
+    "original": "library/cafe/original/shrimp_cream_pasta.jpg",
+    "feed": "library/cafe/feed/shrimp_cream_pasta.jpg",
+    "story": "library/cafe/story/shrimp_cream_pasta.jpg",
+    "sha256": "a12949a351717f321cdd1fd1423d9c8b6c0320ce97d7a3bc795e620beadd257e",
+    "people": "none"
+   },
+   {
+    "id": "seafood_tomato_pasta",
+    "desc": "해물 토마토 파스타 22,000원 (NEW)",
+    "original": "library/cafe/original/seafood_tomato_pasta.jpg",
+    "feed": "library/cafe/feed/seafood_tomato_pasta.jpg",
+    "story": "library/cafe/story/seafood_tomato_pasta.jpg",
+    "sha256": "4ff0dd7cf1d585597d57836ef73fc597d469149f2410a62b656c23821ae9b05b",
+    "people": "none"
+   },
+   {
+    "id": "ricotta_salad",
+    "desc": "리코타 샐러드 20,000원",
+    "original": "library/cafe/original/ricotta_salad.jpg",
+    "feed": "library/cafe/feed/ricotta_salad.jpg",
+    "story": "library/cafe/story/ricotta_salad.jpg",
+    "sha256": "3e95093e944c27a2ebba2fb747924c274cf495d6c54a949c9f4647769406bcab",
+    "people": "none"
+   },
+   {
+    "id": "lounge_lakeview",
+    "desc": "2층 레스토랑 내부, 통창 너머 청평호+인피니티풀 (늦가을 산색)",
+    "original": "library/cafe/original/lounge_lakeview.jpg",
+    "feed": "library/cafe/feed/lounge_lakeview.jpg",
+    "story": "library/cafe/story/lounge_lakeview.jpg",
+    "sha256": "80205c4011ebf8644ac7d7af3e64d4aa62d577e6cb9dc55f6f2852fe0bc94fc7",
+    "people": "none"
+   },
+   {
+    "id": "menu_board",
+    "desc": "CASA 32 RIVER & FIRE 레스토랑 메뉴판 (디자인에 야자수/여름풀 배경 있음 - 겨울 사용 시 주의)",
+    "original": "library/cafe/original/menu_board.jpg",
+    "feed": "library/cafe/feed/menu_board.jpg",
+    "story": "library/cafe/story/menu_board.jpg",
+    "sha256": "430fee6659934cecb4e3de5f56a4003e263b7672b8a607738a2dff99946404ac",
+    "people": "none"
+   },
+   {
+    "id": "infinity_pool_2f",
+    "desc": "2층에서 내려다본 인피니티풀+청평호, 겨울 나목",
+    "original": "library/cafe/original/infinity_pool_2f.jpg",
+    "feed": "library/cafe/feed/infinity_pool_2f.jpg",
+    "story": "library/cafe/story/infinity_pool_2f.jpg",
+    "sha256": "c8fa3fbcb43cf3e9779e5c5410d66ed8a4993f91829e4acafd987aef9aab02f2",
+    "people": "none"
+   }
+  ]
  }
 }
