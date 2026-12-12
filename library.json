@@ -824,6 +824,7 @@
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
   "last_reel": "2026-12-10",
-  "next_due": "2026-12-13"
+  "next_due": "2026-12-17",
+  "note": "12-14 reel = cafe-restaurant reel posted by the cafe thread; auto chain resumes 12-17"
  }
 }
