@@ -18,7 +18,7 @@ def _spaced(draw, text, font, y, track, fill, W=1080):
     total = sum(widths) + track * (len(text) - 1); x = (W - total) / 2
     for c, w in zip(text, widths):
         draw.text((x, y), c, font=font, fill=fill); x += w + track
-def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None):
+def make_plex(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None):
     ENG = _f("IBMPlexSansKR-Light.ttf", 34)
     KOR = _f("IBMPlexSansKR-Medium.ttf", 62)
     SUB = _f("IBMPlexSansKR-Regular.ttf", 32)
@@ -49,3 +49,33 @@ def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None):
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); shadow.putalpha(txt.split()[3].point(lambda a: int(a * 0.8)))
     shadow = shadow.filter(ImageFilter.GaussianBlur(6))
     out = Image.alpha_composite(base, shadow); return Image.alpha_composite(out, txt)
+
+
+# --- House style since 2026-12-13 (user picked 여기어때 잘난체 "bubble" look; IBM Plex rejected) ---
+_JAL = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts", "Jalnan.woff")
+def _plain(base, text, cy, size, col=(255, 255, 255, 255), edge=(92, 46, 18, 255), W=1080):
+    d = ImageDraw.Draw(base); f = ImageFont.truetype(_JAL, size)
+    ws = text.split(" "); gap = size * 0.3; lens = [d.textlength(w, font=f) for w in ws]
+    x = (W - sum(lens) - gap * (len(ws) - 1)) / 2
+    for w, l in zip(ws, lens):
+        d.text((x, cy), w, font=f, fill=col, stroke_width=max(3, size // 9), stroke_fill=edge, anchor="ls"); x += l + gap
+    return base
+def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None):
+    """Bubble title overlay (orange fill, white ring, brown edge, soft shadow) + plain 잘난체 sub/eng. Same API as before."""
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from bubble import bubble
+    lines = kor.split("\n"); n = len(lines)
+    size = 92 if max(len(l) for l in lines) <= 8 else (82 if max(len(l) for l in lines) <= 11 else 70)
+    lh = int(size * 1.22)
+    block = (64 if eng else 0) + n * lh + (76 if sub else 0)
+    y0 = {"low": int(H * 0.70) - block, "mid": (H - block) // 2, "high": int(H * 0.15), "bottom": int(H * 0.82) - block}[pos]
+    out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    veil = Image.new("L", (W, H), 0); ImageDraw.Draw(veil).rectangle((0, y0 - 60, W, y0 + block + 60), fill=45)
+    out.putalpha(veil.filter(ImageFilter.GaussianBlur(90)))
+    y = y0
+    if eng: out = _plain(out, eng, y + 40, 32, W=W); y += 64
+    for ln in lines:
+        y += lh; out = bubble(out, ln, _JAL, size, y - int(size * 0.18), W=W)
+    if sub: out = _plain(out, sub, y + 62, 36, W=W)
+    _spaced(ImageDraw.Draw(out), "CASA 32", _f("CormorantGaramond.ttf", 30, 500), H - int(H * 0.11), 14, (255, 255, 255, 215), W)
+    return out
