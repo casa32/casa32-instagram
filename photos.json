@@ -706,5 +706,12 @@
   "sha256": "15515796daa95270cf46860bbf726fef765d1728bad5fe7ff6779dbf2d8de461",
   "story_used": "2026-12-11",
   "note": "winter bare hills, blue pool, no snow; weather search failed -> season only"
+ },
+ {
+  "id": "rp_grill_sat",
+  "src": "casa32-review-photos:review-photos/yanolja_pension/promo/04_food_2026-10-07.jpg",
+  "sha256": "7f0f46e0ad26c754e8a6c063faf481d9b642cccc32d7bdbf85c1c3845ee70366",
+  "story_used": "2026-12-12",
+  "note": "terrace grill shrimp/scallops; weather search failed -> season only"
  }
 ]
