@@ -600,6 +600,45 @@
    "used": "2026-12-11",
    "season": "winter teaser (framed 지난겨울/올겨울)",
    "media_id": "17880468834580843"
+  },
+  {
+   "id": "cafe-launch-2026-12",
+   "desc": "2층 레스토랑 River & Fire 오픈: 바베큐 표지 \"닭이 서서 나와요.\", 잘난체 버블 글씨",
+   "dir": "library/cafe/launch-2026-12/carousel",
+   "slides": [
+    {
+     "slide": "01.jpg",
+     "sha256": "d1ae82d8ac558b82714b1e67d1d568d74d703df180c3b4958bc7d53dfa4143bf"
+    },
+    {
+     "slide": "02.jpg",
+     "sha256": "275af72fbb7058ec194d6d0f977cb54607fbf5bc538e40bf7a0401a4a85f7b0d"
+    },
+    {
+     "slide": "03.jpg",
+     "sha256": "6ced6b1bdf4b90eca55a166a7400bd3b60f689324c143d64c64eb33e241f9124"
+    },
+    {
+     "slide": "04.jpg",
+     "sha256": "cb8dc2e745a0a85303ffc239be6d66387e19bd2166b0be3801706c61a4480739"
+    },
+    {
+     "slide": "05.jpg",
+     "sha256": "84ed0b40e0aca8a1398364a6daaf6746119e87b60a9c9ec0b715d5db880fee93"
+    },
+    {
+     "slide": "06.jpg",
+     "sha256": "3a23d74a9b0bfaecc74155a1c9eb8f0123f1e89fd3e24e0fb9607a2cb74df8c5"
+    },
+    {
+     "slide": "07.jpg",
+     "sha256": "124b1b6c434b57647263af2900a60d10e6901bb116b88c6ed71057c7c20d9460"
+    }
+   ],
+   "used": "2026-12-13",
+   "season": "winter",
+   "media_id": "18506243938101384",
+   "permalink": "https://www.instagram.com/p/Dg3-TGWiB9L/"
   }
  ],
  "reels": [
@@ -905,7 +944,8 @@
     ]
    },
    "carousel": {
-    "scheduled": "2026-12-13 13:00 KST"
+    "used": "2026-12-13",
+    "media_id": "18506243938101384"
    },
    "reel": {
     "scheduled": "2026-12-14 12:00 KST"
