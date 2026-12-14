@@ -713,5 +713,12 @@
   "sha256": "7f0f46e0ad26c754e8a6c063faf481d9b642cccc32d7bdbf85c1c3845ee70366",
   "story_used": "2026-12-12",
   "note": "terrace grill shrimp/scallops; weather search failed -> season only"
+ },
+ {
+  "id": "raw_pool_mon",
+  "src": "raw-casa-photos/photos/KakaoTalk_20261113_124637229_10.jpg",
+  "sha256": "a48dbc07c984eb6cee5eb1b9e4082ee452f70ede6dc081fc2616f32d6ba5ea06",
+  "story_used": "2026-12-14",
+  "note": "bright pool + building, portrait crop fx0.78 (no green hills); weekday 14시 perk; weather search failed -> season only"
  }
 ]
