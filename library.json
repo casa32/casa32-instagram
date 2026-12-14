@@ -771,6 +771,15 @@
    "used": "2026-12-10",
    "season": "all-season (sunset/night)",
    "media_id": "18095574083219620"
+  },
+  {
+   "id": "cafe-launch-2026-12",
+   "desc": "2층 레스토랑 오픈 15s, 훅 \"가평에서 닭이 서서 나와요.\", 잘난체 버블 글씨, 오리지널 음악",
+   "file": "library/cafe/launch-2026-12/reel.mp4",
+   "cover": "library/cafe/launch-2026-12/reel-cover.jpg",
+   "used": "2026-12-14",
+   "season": "winter",
+   "media_id": "18033495029864296"
   }
  ],
  "excluded": [
@@ -948,7 +957,8 @@
     "media_id": "18506243938101384"
    },
    "reel": {
-    "scheduled": "2026-12-14 12:00 KST"
+    "used": "2026-12-14",
+    "media_id": "18033495029864296"
    }
   }
  }
