@@ -639,6 +639,40 @@
    "season": "winter",
    "media_id": "18506243938101384",
    "permalink": "https://www.instagram.com/p/Dg3-TGWiB9L/"
+  },
+  {
+   "id": "winter-3things",
+   "desc": "12월에 가평 오면 다들 하는 3가지 (빈백, 30~32도 수영, 테라스 새우) + 평일 2시 체크아웃 카드, 잘난체 버블",
+   "dir": "library/carousel/winter-3things",
+   "slides": [
+    {
+     "slide": "01.jpg",
+     "source": "/mnt/project-files/instagram/raw-casa-photos/photos/KakaoTalk_20261113_124637229_08.jpg",
+     "sha256": "a8d94f56d4da396d57b58926c0734af143fcc1b7052eda21482220ac2aa639dd"
+    },
+    {
+     "slide": "02.jpg",
+     "source": "/mnt/project-files/instagram/raw-casa-photos/photos/KakaoTalk_20261113_124637229_06.jpg",
+     "sha256": "7334a88716235c87bcda0b931c2d0e58dee368550c7156d5ecbe038540e44b2d"
+    },
+    {
+     "slide": "03.jpg",
+     "source": "/mnt/project-files/instagram/raw-casa-photos/photos/KakaoTalk_20261113_124637229_09.jpg",
+     "sha256": "7bf20f8b26bfb18af6b302669861e5d7cb8b6857a21e4018b1e45981e471e0ae"
+    },
+    {
+     "slide": "04.jpg",
+     "source": "casa32-review-photos:review-photos/yanolja_pension/promo/05_food_2026-10-07.jpg",
+     "sha256": "51a8cc04bf92575cfdf2df201cffd3ca78bb24dce4f2beecb3f3536be41bb908"
+    },
+    {
+     "slide": "05.jpg",
+     "source": "/mnt/project-files/instagram/raw-casa-photos/photos/KakaoTalk_20261113_124637229_08.jpg",
+     "sha256": "a8d94f56d4da396d57b58926c0734af143fcc1b7052eda21482220ac2aa639dd"
+    }
+   ],
+   "used": "2026-12-15",
+   "season": "winter (autumn-brown hills, no snow)"
   }
  ],
  "reels": [
