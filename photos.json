@@ -720,5 +720,12 @@
   "sha256": "a48dbc07c984eb6cee5eb1b9e4082ee452f70ede6dc081fc2616f32d6ba5ea06",
   "story_used": "2026-12-14",
   "note": "bright pool + building, portrait crop fx0.78 (no green hills); weekday 14시 perk; weather search failed -> season only"
+ },
+ {
+  "id": "rp_grill_night",
+  "src": "casa32-review-photos:review-photos/yanolja_pension/promo/22_food_2026-08-14.jpg",
+  "sha256": "f825db97c0d674d3bc11a8c389a9cc0f19aa7b97488ea75225730f51768e5904",
+  "story_used": "2026-12-15",
+  "note": "night grill over lit pool; weather search failed -> season only. Rejected mv_19 (barrel sauna visible)."
  }
 ]
