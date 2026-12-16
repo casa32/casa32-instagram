@@ -1,7 +1,7 @@
 import sys; sys.path.insert(1,'tools')
 import retouch2_blog as R, typo, glob, numpy as np, cv2
 from PIL import Image
-OUT=sys.argv[2]; N='new/photos/KakaoTalk_20261113_'
+OUT=sys.argv[2] if len(sys.argv)>2 else '.'; N='new/photos/KakaoTalk_20261113_'
 def pop(a, clip=2.0, vib=0.35, gamma=0.92, bright=1.06):
     u=(np.clip(a,0,1)*255).astype(np.uint8)
     lab=cv2.cvtColor(u,cv2.COLOR_RGB2LAB); L,A,B=cv2.split(lab)
