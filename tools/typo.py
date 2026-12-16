@@ -76,7 +76,27 @@ def pick_palette(bg, seed=""):
     elif h < 0.17 or h > 0.92: opts = ["sky", "mint", "lemon"]
     else: opts = ["pink", "orange", "sky"]
     return opts[zlib.crc32(seed.encode()) % len(opts)]
-def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None, palette=None):
+# Official brand assets (user 2026-12-16: "로고와 폰트야 앞으로 무조건 이걸로 사용해"):
+# Dolce Vita Light = Latin caps only (no Hangul) -> English lines + numbers; Korean stays 잘난체 bubble. Logo replaces the old Cormorant "CASA 32" mark.
+_DV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts", "DolceVita-Light.ttf")
+_LOGO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "brand", "casa32-logo-%s.png")
+def _brand_line(base, text, cy, size, W=1080):
+    f = ImageFont.truetype(_DV, size); t = text.upper()
+    sh = Image.new("RGBA", base.size, (0, 0, 0, 0)); d = ImageDraw.Draw(sh)
+    w = d.textlength(t, font=f) + 4 * (len(t) - 1); x = (W - w) / 2
+    for ch in t:
+        d.text((x, cy), ch, font=f, fill=(255, 255, 255, 255), anchor="ls", stroke_width=1, stroke_fill=(255, 255, 255, 255)); x += d.textlength(ch, font=f) + 4
+    shadow = Image.new("RGBA", base.size, (40, 18, 4, 0)); shadow.putalpha(sh.split()[3].point(lambda a: int(a * 0.7)))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(4))
+    return Image.alpha_composite(Image.alpha_composite(base, shadow), sh)
+def _logo(base, cy, W=1080, which="white", width=300):
+    if not which: return
+    lg = Image.open(_LOGO % which).convert("RGBA"); lg = lg.resize((width, int(width * lg.height / lg.width)), Image.LANCZOS)
+    sh = Image.new("RGBA", lg.size, (0, 0, 0, 0)); sh.putalpha(lg.split()[3].point(lambda a: int(a * 0.45)))
+    sh = sh.filter(ImageFilter.GaussianBlur(3))
+    x, y = (W - lg.width) // 2, cy - lg.height // 2
+    base.alpha_composite(sh, (x + 2, y + 2)); base.alpha_composite(lg, (x, y))
+def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None, palette=None, logo="white"):
     """Bubble title overlay (orange fill, white ring, brown edge, soft shadow) + plain 잘난체 sub/eng. Same API as before."""
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from bubble import bubble
@@ -90,9 +110,9 @@ def make(eng, kor, sub=None, pos="low", W=1080, H=1920, bg=None, palette=None):
     veil = Image.new("L", (W, H), 0); ImageDraw.Draw(veil).rectangle((0, y0 - 60, W, y0 + block + 60), fill=45)
     out.putalpha(veil.filter(ImageFilter.GaussianBlur(90)))
     y = y0
-    if eng: out = _plain(out, eng, y + 40, 32, W=W); y += 64
+    if eng: out = _brand_line(out, eng, y + 44, 40, W=W); y += 64
     for ln in lines:
         y += lh; out = bubble(out, ln, _JAL, size, y - int(size * 0.18), fill=fill, edge=edge, W=W)
     if sub: out = _plain(out, sub, y + 62, 36, W=W)
-    _spaced(ImageDraw.Draw(out), "CASA 32", _f("CormorantGaramond.ttf", 30, 500), H - int(H * 0.11), 14, (255, 255, 255, 215), W)
+    _logo(out, H - int(H * 0.11), W, logo)
     return out
