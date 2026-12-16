@@ -727,5 +727,12 @@
   "sha256": "f825db97c0d674d3bc11a8c389a9cc0f19aa7b97488ea75225730f51768e5904",
   "story_used": "2026-12-15",
   "note": "night grill over lit pool; weather search failed -> season only. Rejected mv_19 (barrel sauna visible)."
+ },
+ {
+  "id": "raw_pool_quiz",
+  "src": "raw-casa-photos/photos/KakaoTalk_20261113_124637229_23.jpg",
+  "sha256": "37f58e63c4cf298399c4341987891ebe8ff9e7400a1f1499d844b8a6e8dcd3f2",
+  "story_used": "2026-12-16",
+  "note": "quiz story; rejected _16 (jet ski in pool = summer cue). weather search failed -> season only"
  }
 ]
