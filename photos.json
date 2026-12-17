@@ -734,5 +734,12 @@
   "sha256": "37f58e63c4cf298399c4341987891ebe8ff9e7400a1f1499d844b8a6e8dcd3f2",
   "story_used": "2026-12-16",
   "note": "quiz story; rejected _16 (jet ski in pool = summer cue). weather search failed -> season only"
+ },
+ {
+  "id": "rp_table_vs",
+  "src": "casa32-review-photos:review-photos/yanolja_pension/promo/29_food_2026-06-29.jpeg",
+  "sha256": "5a398e18ce34fe84c6ebbac873989f688a03e5d830953cde059ef376ca20446e",
+  "story_used": "2026-12-17",
+  "note": "dinner poll; rejected raw 125734003_10 (cones, children). weather search failed -> season only"
  }
 ]
