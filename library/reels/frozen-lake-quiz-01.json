@@ -1,0 +1,48 @@
+{
+ "raw_root": "/mnt/project-files/instagram/raw-casa-photos/",
+ "segments": [
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20261113_124027091.mp4",
+   "start": 0.0,
+   "dur": 3.0,
+   "eng": "LAST WINTER",
+   "kor": "청평호가 꽁꽁 언 날\n저희는 뭐 했게요?",
+   "pos": "high",
+   "look": "eq=contrast=1.08:saturation=1.4:brightness=0.05:gamma=1.06,unsharp=5:5:0.5",
+   "fadein": 0
+  },
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20261113_124027091.mp4",
+   "start": 5.2,
+   "dur": 2.6,
+   "kor": "보트 타기?\n아니요.",
+   "pos": "high",
+   "look": "eq=contrast=1.08:saturation=1.4:brightness=0.05:gamma=1.06,unsharp=5:5:0.5"
+  },
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20261113_125738936.mp4",
+   "start": 0.0,
+   "dur": 4.8,
+   "kor": "32도 물에\n들어갔어요",
+   "sub": "사계절 30~32°C 인피니티풀",
+   "pos": "bottom",
+   "look": "eq=contrast=1.08:saturation=1.4:brightness=0.05:gamma=1.06,unsharp=5:5:0.5"
+  },
+  {
+   "type": "video",
+   "path": "videos/KakaoTalk_20261113_125803661.mp4",
+   "start": 0.3,
+   "dur": 5.5,
+   "kor": "올겨울 첫눈 오는 날\n누구랑 들어오실래요?",
+   "sub": "팔로우해 두시면 첫눈 소식 먼저 드려요",
+   "pos": "bottom",
+   "look": "eq=contrast=1.08:saturation=1.4:brightness=0.05:gamma=1.06,unsharp=5:5:0.5",
+   "zoom": 1.2,
+   "ax": 1.0,
+   "ay": 0.5
+  }
+ ]
+}

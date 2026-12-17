@@ -23,7 +23,7 @@ for k, s in enumerate(spec["segments"]):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(s.get("start", 0) + d / 2), "-i", src, "-frames:v", "1", f"{tmp}/f{k}.jpg"], check=True)
         bg = E.fit(Image.open(f"{tmp}/f{k}.jpg"), 1080, 1920)
     typo.make(s.get("eng"), s["kor"], s.get("sub"), s.get("pos", "low"), bg=bg).save(f"{tmp}/o{k}.png")
-    fade = f"fade=t=in:st=0:d=0.5,fade=t=out:st={d-0.5}:d=0.5"
+    fi = s.get("fadein", 0.5); fade = (f"fade=t=in:st=0:d={fi}," if fi else "") + f"fade=t=out:st={d-0.5}:d=0.5"
     ov = f"[1:v]format=rgba,fade=t=in:st=0.4:d=0.8:alpha=1[o];"
     if s["type"] == "photo":
         n = int(d * 30)
@@ -33,10 +33,10 @@ for k, s in enumerate(spec["segments"]):
         w, h = probe(src)
         if h >= w * 1.5:
             z = s.get("zoom", 1.0); cw, ch = int(1080 * z) // 2 * 2, int(1920 * z) // 2 * 2
-            base = f"[0:v]scale={cw}:{ch}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{s.get('ax', 0.5)}:(ih-1920)*{s.get('ay', 0.5)},{LOOK},fps=30[b];"
+            base = f"[0:v]scale={cw}:{ch}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{s.get('ax', 0.5)}:(ih-1920)*{s.get('ay', 0.5)},{s.get('look', LOOK)},fps=30[b];"
         else:
             base = (f"[0:v]split[x][y];[x]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.08[bgv];"
-                    f"[y]scale=1080:-2,{LOOK}[fg];[bgv][fg]overlay=0:(H-h)/2-160,fps=30[b];")
+                    f"[y]scale=1080:-2,{s.get('look', LOOK)}[fg];[bgv][fg]overlay=0:(H-h)/2-160,fps=30[b];")
         fc = ov + base + f"[b][o]overlay=0:0,{fade}[v]"
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(s.get("start", 0)), "-t", str(d), "-i", src, "-loop", "1", "-t", str(d), "-i", f"{tmp}/o{k}.png", "-filter_complex", fc, "-map", "[v]"]
     subprocess.run(cmd + ENC + [seg], check=True); parts.append(seg)
