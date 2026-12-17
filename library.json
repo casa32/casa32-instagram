@@ -815,6 +815,16 @@
    "used": "2026-12-14",
    "season": "winter",
    "media_id": "18033495029864296"
+  },
+  {
+   "id": "frozen-lake-quiz-01",
+   "spec": "library/reels/frozen-lake-quiz-01.json",
+   "video": "library/reels/frozen-lake-quiz-01.mp4",
+   "cover": "library/reels/covers/frozen-lake-quiz-01.jpg",
+   "season": "winter-teaser",
+   "date": "2026-12-17",
+   "media_id": "pending-cache (posted 2026-12-17T03:23:04Z, Windsor history succeeded)",
+   "note": "snow teaser framed LAST WINTER; clips 124027091, 125738936, 125803661 (cone cropped out)"
   }
  ],
  "excluded": [
@@ -902,13 +912,17 @@
    "date": "2026-12-11",
    "kind": "feed",
    "media": "library/carousel/winter-swim-checklist/"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "reel",
+   "id": "frozen-lake-quiz-01"
   }
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
-  "last_reel": "2026-12-10",
-  "next_due": "2026-12-17",
-  "note": "12-14 reel = cafe-restaurant reel posted by the cafe thread; auto chain resumes 12-17"
+  "last_reel": "2026-12-17",
+  "next_due": "2026-12-20"
  },
  "cafe": {
   "note": "2층 레스토랑 CASA 32 RIVER & FIRE (owner upload 2026-12-12). Not in auto-post rotation; launch reel/story/carousel drafts await owner review.",
