@@ -1,5 +1,5 @@
 import numpy as np, wave
-SR=44100; BPM=96; B=60/BPM; DUR=15.0; N=int(SR*DUR)
+SR=44100; BPM=96; B=60/BPM; DUR=20.0; N=int(SR*DUR)
 rng=np.random.default_rng(19)
 mix=np.zeros((N,2))
 def m2f(m): return 440*2**((m+5-69)/12)
@@ -38,9 +38,9 @@ def chime(m,vel=0.12):
     n=int(SR*2.5); t=np.arange(n)/SR; f=m2f(m)
     return (np.sin(2*np.pi*f*t)+0.4*np.sin(2*np.pi*f*2.76*t)*np.exp(-t*3))*np.exp(-t*1.6)*(1-np.exp(-t*800))*vel
 # chords (midi) per bar: Dmaj9, Bm9, Gmaj9, A6sus, Dmaj9, Gmaj9
-chords=[([50],[62,66,69,73,76]),([47],[62,66,69,73]),([43],[59,62,66,69,74]),([45],[61,64,66,71]),([50],[62,66,69,73,76]),([43],[59,62,66,69,74])]
+chords=[([50],[62,66,69,73,76]),([47],[62,66,69,73]),([43],[59,62,66,69,74]),([45],[61,64,66,71]),([50],[62,66,69,73,76]),([43],[59,62,66,69,74]),([47],[62,66,69,73]),([45],[61,64,66,71])]
 bars=int(DUR/(4*B))+1
-for b in range(6):
+for b in range(8):
     t0=b*4*B; root,ch=chords[b]
     for hit,dur,v in [(0,1.4*B,0.16),(1.5*B,0.9*B,0.10),(2.5*B,1.4*B,0.13)]:
         for k,m in enumerate(ch): add(ep(m,dur,v),t0+hit+k*0.006,pan=(k-2)*0.15)
@@ -50,10 +50,10 @@ for b in range(6):
     add(rim(),t0+B); add(rim(),t0+3*B)
     for e in range(8): add(shaker(0.05 if e%2 else 0.035),t0+e*B/2+ (0.012 if e%2 else 0), pan=0.3)
 # sparkle chimes at the cut points
-for t,m in [(0,86),(2*4*B,88),(4*4*B,86),(5*4*B,81)]: add(chime(m),t,pan=-0.3)
+for t,m in [(0,86),(2*4*B,88),(4*4*B,86),(6*4*B,88),(7*4*B,81)]: add(chime(m),t,pan=-0.3)
 # soft reverse swell into first downbeat? start is t=0, so add a swell before bar 5 (CTA)
 n=int(SR*1.2); t=np.arange(n)/SR; sw=hp_noise(n)*(t/1.2)**3*0.10
-add(sw,4*4*B-1.2)
+add(sw,6*4*B-1.2)
 # reverb via FFT convolution
 ir_n=int(SR*2.0); t=np.arange(ir_n)/SR
 irL=rng.standard_normal(ir_n)*np.exp(-t*3.2); irR=rng.standard_normal(ir_n)*np.exp(-t*3.2)
@@ -69,5 +69,5 @@ f=int(SR*0.4); out[-f:]*=np.linspace(1,0.25,f)[:,None]
 out=np.tanh(out*1.3)/np.tanh(1.3)
 out*=0.89/np.abs(out).max()
 pcm=(out*32767).astype(np.int16)
-w=wave.open('/home/user/work/music2.wav','wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes()); w.close()
+w=wave.open('/home/user/work/music20.wav','wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes()); w.close()
 print('ok')
