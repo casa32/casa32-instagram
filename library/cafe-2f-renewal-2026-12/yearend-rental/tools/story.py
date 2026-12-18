@@ -1,9 +1,9 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from design import *
 OUT = "/mnt/project-files/instagram/cafe-2f-rental-2026-12/story"; os.makedirs(OUT, exist_ok=True)
-S = [
- ("2f_xmas_hall_projector", 0.5, 0.0, "Private Floor   Year End", "이 층을 통째로 쓴다면\n뭐 하실래요?", "까사32 2층 레스토랑, 연말 대관·행사 받아요", 260, "navy", None),
- ("2f_xmas_tree_bbq_window", 0.5, 0.0, "Parties   Workshops   Celebrations", "송년회, 생일, 프러포즈,\n팀 워크숍까지", "뭘 하든 창밖은 청평호예요", 190, "navy", None),
- ("2f_table_for_two_pool", 0.5, 0.0, "Booking Now", "12월 날짜는\n먼저 묻는 분 거예요", "대관·행사 문의 DM 또는 031-584-5678", 250, "navy", "팔로우해 두시면 이벤트 소식도 먼저 드려요"),
+S = [  # v2: hook -> reply bait -> share/send
+ ("2f_pool_view_pasta", 1.0, 0.0, "Private Floor   Year End", "이 층 전체를\n우리끼리만 쓴다면?", "까사32 2층, 연말 대관·행사 받아요", 250, "navy", None),
+ ("2f_xmas_tree_bbq_window", 0.5, 0.0, "Your Pick", "송년회, 워크숍,\n프러포즈, 생일 파티", "여기서 하신다면 뭐 하실래요? 답장 주세요", 190, "navy", None),
+ ("2f_xmas_hall_projector", 0.5, 0.0, "Booking Now", "같이 올 사람한테\n이 스토리 보내 보세요", "대관·행사 문의 DM 또는 031-584-5678", 250, "navy", "팔로우해 두시면 이벤트 소식도 먼저 드려요"),
 ]
 ims = []
 for i, (n, fx, fy, eng, kor, sub, top, th, sub2) in enumerate(S, 1):
