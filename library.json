@@ -674,6 +674,45 @@
    "used": "2026-12-15",
    "season": "winter (autumn-brown hills, no snow)",
    "media_id": "17920140954559307"
+  },
+  {
+   "id": "winter-quiz",
+   "dir": "library/carousel/winter-quiz",
+   "slides": 7,
+   "used": "2026-12-18",
+   "media_id": "pending-cache (posted 2026-12-18T00:53:17Z, Windsor history succeeded)",
+   "season": "winter",
+   "sources": [
+    {
+     "path": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2025-03-13_54_pool.jpg",
+     "sha256": "7696b1ac226d88d0686304bf66f0a9372d63e7822c70da7cd5b8062e2a6327c1"
+    },
+    {
+     "path": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2025-01-29_57_pool.jpg",
+     "sha256": "68225230d9eaf38c19ae600d1f557419f5fd0bfd9d2b065a313a90af1f0ea2a6"
+    },
+    {
+     "path": "casa32-review-photos:review-photos/yanolja_pension/promo/10_exterior_2026-08-26.jpg",
+     "sha256": "90f090e8491de3b8c5f0cc37aadb4c3467dcb2eb93757e32a5fec63e20f53274"
+    },
+    {
+     "path": "casa32-review-photos:official/yanolja_resort/객실_20240927_66f69b5ea5fbd7.62753999.jpg",
+     "sha256": "74e569300acfd2030e4fe8d804e16cf92fe444cef0cf55fc9fdc682a8bb4af6e"
+    },
+    {
+     "path": "casa32-review-photos:official/yanolja_pension/객실_20250423_68083ab500d767.47169500.jpg",
+     "sha256": "8f4f65529691bc0920c25a4cf36a8264e892fab30d78d014587e289d0fd8550b"
+    },
+    {
+     "path": "casa32-review-photos:review-photos/yanolja_pension/promo/33_food_2026-06-09.jpeg",
+     "sha256": "95e2d23031b53f4dbd9ff21902c277a8774fb98daaaddd5bf7e52705aa592744"
+    },
+    {
+     "path": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2026-08-06_05_pool.jpg",
+     "sha256": "ee9915c0db38be94c7c46fdf625188443cb477092b79d1ca2e14d84c04c93500"
+    }
+   ],
+   "note": "5-question quiz: water temp, pool hours, weekday checkout, in-room whirlpool, restaurant last order. Answers 2-3-3-1-2. Light mosaic on 2 poolside figures in 03."
   }
  ],
  "reels": [
