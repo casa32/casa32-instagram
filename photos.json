@@ -741,5 +741,12 @@
   "sha256": "5a398e18ce34fe84c6ebbac873989f688a03e5d830953cde059ef376ca20446e",
   "story_used": "2026-12-17",
   "note": "dinner poll; rejected raw 125734003_10 (cones, children). weather search failed -> season only"
+ },
+ {
+  "id": "rp_friday_nightpool",
+  "src": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2024-10-20_41_pool.jpg",
+  "sha256": "2a8d195dbc560f8d0b5ddfb34cc53fe5e249c8ae259db903e963f29f8ebe9b9c",
+  "story_used": "2026-12-18",
+  "note": "night pool logo, watermark cropped; '금요일 밤 11시까지 이 불 안 꺼져요'"
  }
 ]
