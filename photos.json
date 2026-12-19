@@ -749,5 +749,12 @@
   "story_used": "2026-12-18",
   "note": "night pool logo, watermark cropped; '금요일 밤 11시까지 이 불 안 꺼져요'",
   "media_id": "18095279180704466"
+ },
+ {
+  "id": "raw_weekend_swim",
+  "src": "raw:photos/KakaoTalk_20261113_124637229_12.jpg",
+  "sha256": "393c07752fb4cc9d5aed5197c254addbc959d9ae9ba1ce480a54bb02be29f348",
+  "story_used": "2026-12-19",
+  "note": "'주말인데 수영복 아직 안 챙기셨어요?'"
  }
 ]
