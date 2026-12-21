@@ -961,7 +961,8 @@
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
   "last_reel": "2026-12-17",
-  "next_due": "2026-12-20"
+  "next_due": "2026-12-23",
+  "note": "reel task rescheduled to 12-23 12:17 KST (changed 12-18 outside this thread)"
  },
  "cafe": {
   "note": "2층 레스토랑 CASA 32 RIVER & FIRE (owner upload 2026-12-12). Not in auto-post rotation; launch reel/story/carousel drafts await owner review.",
