@@ -713,6 +713,33 @@
     }
    ],
    "note": "5-question quiz: water temp, pool hours, weekday checkout, in-room whirlpool, restaurant last order. Answers 2-3-3-1-2. Light mosaic on 2 poolside figures in 03."
+  },
+  {
+   "id": "christmas-3things",
+   "dir": "library/carousel/christmas-3things",
+   "slides": 5,
+   "used": "2026-12-22",
+   "media_id": "18152015044575136",
+   "season": "winter",
+   "sources": [
+    {
+     "path": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2026-08-04_23_pool.jpg",
+     "sha256": "67859a074374c28d34c19336a284b313ef64040de0347f6a8e4475d9bed571d3"
+    },
+    {
+     "path": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2025-08-27_36_pool.jpg",
+     "sha256": "e12c21e78af82524aa7ebd3f00b5c9272d3e5d6bb88d7470a65678a77fcc158f"
+    },
+    {
+     "path": "casa32-review-photos:official/yanolja_resort/객실_20240927_66f6ab61bc89a8.26716265.jpg",
+     "sha256": "9292b7d3ee73b2c1a8d947096ffccd6372208767b74d5dff8f6853a784006115"
+    },
+    {
+     "path": "casa32-review-photos:official/yanolja_pension/객실_20250423_68083df83951c6.16473755.jpg",
+     "sha256": "656fa6d055b619829cf9caad61f491139e9f9ae042a02a6cfc374ec1e2de828a"
+    }
+   ],
+   "note": "Christmas 1-night: night swim till 23, in-room whirlpool, weekday 14:00 checkout; slide 5 = send/follow card"
   }
  ],
  "reels": [
