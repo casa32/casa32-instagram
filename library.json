@@ -891,6 +891,16 @@
    "date": "2026-12-17",
    "media_id": "pending-cache (posted 2026-12-17T03:23:04Z, Windsor history succeeded)",
    "note": "snow teaser framed LAST WINTER; clips 124027091, 125738936, 125803661 (cone cropped out)"
+  },
+  {
+   "id": "xmas-swim-bbq-01",
+   "spec": "library/reels/xmas-swim-bbq-01.json",
+   "video": "library/reels/xmas-swim-bbq-01.mp4",
+   "cover": "library/reels/covers/xmas-swim-bbq-01.jpg",
+   "season": "winter",
+   "date": "2026-12-23",
+   "media_id": "18177531145405469",
+   "note": "clips 125811283 @9.0-12.0, @11.8-14.8 (steam pool); photos 2F 2f_xmas_tree_bbq_window, 2f_xmas_wine_table (branch claude/project-thread-6fvjg3). Rejected 130517240 (recognizable faces, group), 164719311 (baked-in sticker)."
   }
  ],
  "excluded": [
@@ -992,8 +1002,8 @@
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
-  "last_reel": "2026-12-17",
-  "next_due": "2026-12-23",
+  "last_reel": "2026-12-23",
+  "next_due": "2026-12-26",
   "note": "reel task rescheduled to 12-23 12:17 KST (changed 12-18 outside this thread)"
  },
  "cafe": {
