@@ -1,0 +1,7 @@
+{"raw_root": "/mnt/project-files/instagram/raw-casa-photos/",
+ "segments": [
+  {"type":"video","path":"videos/KakaoTalk_20261113_125811283.mp4","start":9.0,"dur":3.0,"eng":"CHRISTMAS SWIM","kor":"크리스마스에\n야외 수영 돼요?","pos":"high","fadein":0,"look":"eq=contrast=1.06:saturation=1.3:brightness=0.03,unsharp=5:5:0.5"},
+  {"type":"video","path":"videos/KakaoTalk_20261113_125811283.mp4","start":11.8,"dur":3.0,"kor":"돼요.\n물이 30도 넘어요","sub":"사계절 30~32°C 인피니티풀","pos":"high","look":"eq=contrast=1.06:saturation=1.3:brightness=0.03,unsharp=5:5:0.5"},
+  {"type":"photo","path":"/home/user/casa32-instagram/library/reels/src/2f_xmas_tree_bbq_window.jpg","dur":3.5,"focus_x":0.85,"kor":"나와서 트리 옆에서\n바비큐 세트","sub":"2층 레스토랑 · 밤 10시까지","pos":"high"},
+  {"type":"photo","path":"/home/user/casa32-instagram/library/reels/src/2f_xmas_wine_table.jpg","dur":4.0,"kor":"올 크리스마스\n어디 갈지 정했어요?","sub":"팔로우하면 이벤트 소식 먼저 드려요","pos":"high"}
+ ]}
