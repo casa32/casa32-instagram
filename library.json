@@ -740,6 +740,33 @@
     }
    ],
    "note": "Christmas 1-night: night swim till 23, in-room whirlpool, weekday 14:00 checkout; slide 5 = send/follow card"
+  },
+  {
+   "id": "jan-weekday-3",
+   "dir": "library/carousel/jan-weekday-3/",
+   "slides": 5,
+   "season": "winter (cover = last-winter snow teaser)",
+   "used": "2026-12-25",
+   "media_id": "17972520753233533",
+   "sources": [
+    {
+     "src": "raw:photos/KakaoTalk_20261113_135329028_03.jpg",
+     "sha256": "c0f15452c2bf053854acd5e792e2d4b439a499798ab44db4e784c9e41230f144"
+    },
+    {
+     "src": "raw:photos/KakaoTalk_20261113_140133340_17.jpg",
+     "sha256": "969972995298059eadd3456e7c251279bd55e90638f4277e670f0667d2eb97f5"
+    },
+    {
+     "src": "raw:photos/KakaoTalk_20261113_130502004_14.jpg",
+     "sha256": "a7f66e08e20b0c93c0c094de9b62071dde5b82a2bd6e25641da723b92437f9fd"
+    },
+    {
+     "src": "casa32-instagram@claude/project-thread-6fvjg3:library/cafe-2f-renewal-2026-12/original/2f_xmas_hall_bbq.jpg",
+     "sha256": "301982c8658575b4ce84dadc742f192d4f98c61913426aaa876ec831467624cd"
+    }
+   ],
+   "note": "1월 평일에 오면 생기는 일 3가지: night swim 23:00, 14시 checkout, 2F BBQ"
   }
  ],
  "reels": [
@@ -998,6 +1025,11 @@
    "date": "2026-12-23",
    "kind": "story",
    "media": "story_text/wt_snow_pool_dare.jpg"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "feed",
+   "media": "library/carousel/jan-weekday-3/01.jpg"
   }
  ],
  "reel_schedule": {
