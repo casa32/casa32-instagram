@@ -792,5 +792,13 @@
   "story_used": "2026-12-24",
   "note": "in-room whirlpool filling; '오늘 밤 산타는 월풀 있는 방으로 와요'",
   "media_id": "18125337167075095"
+ },
+ {
+  "id": "rp_xmas_day_2f",
+  "src": "casa32-instagram@claude/project-thread-6fvjg3:library/cafe-2f-renewal-2026-12/original/2f_xmas_hall_projector.jpg",
+  "sha256": "b4611ddc6fa487fa71f4e03f7766410d02cdbc3e45b06807060995df8df0cc44",
+  "story_used": "2026-12-25",
+  "note": "2F restaurant tree + lake; '크리스마스 저녁, 트리 옆 자리 남았을까요?'",
+  "media_id": "17916383118308852"
  }
 ]
