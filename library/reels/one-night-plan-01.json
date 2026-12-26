@@ -1,0 +1,9 @@
+{"raw_root": "/mnt/project-files/instagram/raw-casa-photos/",
+ "segments": [
+  {"type":"photo","path":"/home/user/casa32-instagram/library/reels/src/2f_table_for_two_pool.jpg","dur":2.8,"eng":"1 NIGHT PLAN","kor":"가평 1박\n시간표 짜 드릴게요","sub":"저장해 두면 편해요","pos":"high","fadein":0},
+  {"type":"photo","path":"photos/KakaoTalk_20261113_130502004_06.jpg","dur":2.5,"eng":"15:00","kor":"체크인하고\n소파에 일단 눕기","pos":"high"},
+  {"type":"photo","path":"/home/user/casa32-instagram/library/reels/src/bbq_set_with_salad.jpg","dur":2.6,"eng":"18:30","kor":"저녁은\n바비큐 세트","sub":"2층 레스토랑 · 라스트오더 21:30","pos":"high"},
+  {"type":"photo","path":"/tmp/claude-0/-home-user/29d6f768-046a-5e6a-abe4-d6ce26849069/scratchpad/nightpool43.jpg","dur":2.8,"eng":"21:00","kor":"밤 수영\n11시까지 돼요","sub":"인피니티풀 사계절 30~32°C","pos":"high","focus_x":0.55},
+  {"type":"photo","path":"photos/KakaoTalk_20261113_130502004_10.jpg","dur":2.6,"eng":"NEXT DAY 14:00","kor":"체크아웃은\n오후 2시","sub":"평일(일~목) 홈페이지 예약 시","pos":"high"},
+  {"type":"photo","path":"/home/user/casa32-instagram/library/reels/src/seafood_tomato_pasta_table.jpg","dur":3.0,"eng":"SAVE THIS","kor":"같이 갈 사람한테\n보내 두세요","sub":"팔로우하면 이벤트 소식 먼저 드려요","pos":"high"}
+ ]}
