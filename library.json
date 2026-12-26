@@ -928,6 +928,16 @@
    "date": "2026-12-23",
    "media_id": "18177531145405469",
    "note": "clips 125811283 @9.0-12.0, @11.8-14.8 (steam pool); photos 2F 2f_xmas_tree_bbq_window, 2f_xmas_wine_table (branch claude/project-thread-6fvjg3). Rejected 130517240 (recognizable faces, group), 164719311 (baked-in sticker)."
+  },
+  {
+   "id": "one-night-plan-01",
+   "spec": "library/reels/one-night-plan-01.json",
+   "video": "library/reels/one-night-plan-01.mp4",
+   "cover": "library/reels/covers/one-night-plan-01.jpg",
+   "season": "winter",
+   "date": "2026-12-26",
+   "media_id": "pending-cache (posted 2026-12-26T03:21:19Z, Windsor history succeeded)",
+   "note": "photo reel '1박 시간표': 2F 2f_table_for_two_pool, bbq_set_with_salad, seafood_tomato_pasta_table; raw 130502004_06 (sofa), _10 (bed); promo yanolja_resort_2025-10-08_43_pool (night aerial). No usable unused winter video left."
   }
  ],
  "excluded": [
@@ -1034,8 +1044,8 @@
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
-  "last_reel": "2026-12-23",
-  "next_due": "2026-12-26",
+  "last_reel": "2026-12-26",
+  "next_due": "2026-12-29",
   "note": "reel task rescheduled to 12-23 12:17 KST (changed 12-18 outside this thread)"
  },
  "cafe": {
