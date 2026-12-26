@@ -800,5 +800,13 @@
   "story_used": "2026-12-25",
   "note": "2F restaurant tree + lake; '크리스마스 저녁, 트리 옆 자리 남았을까요?'",
   "media_id": "17916383118308852"
+ },
+ {
+  "id": "rp_sat_night_swim",
+  "src": "casa32-review-photos:review-photos/yanolja_pension/promo/27_pool_2026-07-19.jpg",
+  "sha256": "e6bfc488532019a198bddac6fdd6358f4efa8256d26b7a4d0ac29b561959ef55",
+  "story_used": "2026-12-26",
+  "note": "night pool (people cropped out); '토요일 밤 11시까지 이 물에 있어도 돼요'",
+  "media_id": "17895693309534645"
  }
 ]
