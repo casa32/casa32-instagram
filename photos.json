@@ -808,5 +808,13 @@
   "story_used": "2026-12-26",
   "note": "night pool (people cropped out); '토요일 밤 11시까지 이 물에 있어도 돼요'",
   "media_id": "17895693309534645"
+ },
+ {
+  "id": "raw_sunday_checkout",
+  "src": "raw:photos/KakaoTalk_20261113_130502004_16.jpg",
+  "sha256": "3d027d3dc11a3f83a50e9ba0381bc3b7f6c5bd47c79895383357c674ceb054d5",
+  "story_used": "2026-12-27",
+  "note": "loft bed; '일요일에 체크인하면 월요일 2시에 나가요'",
+  "media_id": "18240614185324165"
  }
 ]
