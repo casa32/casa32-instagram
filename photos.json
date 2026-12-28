@@ -816,5 +816,13 @@
   "story_used": "2026-12-27",
   "note": "loft bed; '일요일에 체크인하면 월요일 2시에 나가요'",
   "media_id": "18240614185324165"
+ },
+ {
+  "id": "rp_swim_then_2f",
+  "src": "casa32-instagram@claude/project-thread-6fvjg3:library/cafe-2f-renewal-2026-12/original/2f_pool_view_pasta.jpg",
+  "sha256": "aadb0df782eeb93c6cf491a64ca67143e1bbee93d72be2f5573deba0d53e5589",
+  "story_used": "2026-12-28",
+  "note": "2F restaurant, pool below; '수영하다 배고프면 2층으로 올라오세요'",
+  "media_id": "17918907951378752"
  }
 ]
