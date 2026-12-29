@@ -1,0 +1,53 @@
+{
+ "raw_root": "/mnt/project-files/instagram/raw-casa-photos/",
+ "segments": [
+  {
+   "type": "photo",
+   "path": "photos/KakaoTalk_20261113_135329028_04.jpg",
+   "dur": 2.8,
+   "eng": "LAST WINTER",
+   "kor": "이 물에\n들어갈 수 있을까요?",
+   "sub": "지난겨울 CASA32",
+   "pos": "high",
+   "fadein": 0
+  },
+  {
+   "type": "photo",
+   "path": "photos/KakaoTalk_20261113_135329028.jpg",
+   "dur": 2.8,
+   "eng": "YES",
+   "kor": "들어가요\n물이 30도 넘거든요",
+   "sub": "온수풀 30~32°C · 밤 11시까지",
+   "pos": "high"
+  },
+  {
+   "type": "photo",
+   "path": "/tmp/claude-0/-home-user/29d6f768-046a-5e6a-abe4-d6ce26849069/scratchpad/xm/2f_hall_wide.jpg",
+   "dur": 2.5,
+   "eng": "DINNER",
+   "kor": "나와서 배고프면\n2층 레스토랑",
+   "sub": "라스트오더 21:30",
+   "pos": "high",
+   "focus_x": 0.5
+  },
+  {
+   "type": "photo",
+   "path": "/home/user/casa32-review-photos/review-photos/yanolja_resort/promo/yanolja_resort_2024-10-06_27_bath.jpg",
+   "dur": 2.4,
+   "eng": "BEFORE BED",
+   "kor": "자기 전엔\n객실 월풀 욕조",
+   "pos": "high",
+   "focus_x": 0.5
+  },
+  {
+   "type": "photo",
+   "path": "photos/KakaoTalk_20261113_135329028.jpg",
+   "dur": 3.0,
+   "eng": "SEND THIS",
+   "kor": "같이 들어갈 사람\n태그해 주세요",
+   "sub": "팔로우하면 이벤트 소식 먼저 드려요",
+   "pos": "high",
+   "focus_x": 0.75
+  }
+ ]
+}
