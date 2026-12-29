@@ -824,5 +824,14 @@
   "story_used": "2026-12-28",
   "note": "2F restaurant, pool below; '수영하다 배고프면 2층으로 올라오세요'",
   "media_id": "17918907951378752"
+ },
+ {
+  "id": "rp_2nights_left",
+  "desc": "블루아워 CASA32 사인 (공식 대표사진)",
+  "source": "casa32-review-photos:official/yanolja_resort/대표_20240927_66f6bd71776d26.44539746.jpg",
+  "sha256": "4ef4967aaa20076cb773d45fd94725bce67f82faaad48c8fb1f970f4276932d2",
+  "story": "story_text/rp_2nights_left.jpg",
+  "story_used": "2026-12-29",
+  "media_id": "18088950557381519"
  }
 ]
