@@ -969,6 +969,22 @@
    "date": "2026-12-26",
    "media_id": "pending-cache (posted 2026-12-26T03:21:19Z, Windsor history succeeded)",
    "note": "photo reel '1박 시간표': 2F 2f_table_for_two_pool, bbq_set_with_salad, seafood_tomato_pasta_table; raw 130502004_06 (sofa), _10 (bed); promo yanolja_resort_2025-10-08_43_pool (night aerial). No usable unused winter video left."
+  },
+  {
+   "id": "winter-swim-yes-01",
+   "file": "library/reels/winter-swim-yes-01.mp4",
+   "spec": "library/reels/winter-swim-yes-01.json",
+   "cover": "library/reels/covers/winter-swim-yes-01.jpg",
+   "used": "2026-12-29",
+   "media_id": "pending-cache (posted 2026-12-29T03:22:49Z, Windsor history succeeded)",
+   "season": "winter (last-winter snow teaser)",
+   "sources": [
+    "raw:photos/KakaoTalk_20261113_135329028_04.jpg",
+    "raw:photos/KakaoTalk_20261113_135329028.jpg",
+    "casa32-instagram@claude/project-thread-6fvjg3:library/cafe-2f-renewal-2026-12/original/2f_hall_wide.jpg",
+    "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2024-10-06_27_bath.jpg"
+   ],
+   "note": "photo reel 13.5s: 이 물에 들어갈 수 있을까요? -> 30도 넘어서 들어가요 -> 2F -> whirlpool -> tag a friend"
   }
  ],
  "excluded": [
@@ -1071,12 +1087,17 @@
    "date": "2026-12-25",
    "kind": "feed",
    "media": "library/carousel/jan-weekday-3/01.jpg"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "reel",
+   "id": "winter-swim-yes-01"
   }
  ],
  "reel_schedule": {
   "rule": "one reel every 3 days starting 2026-11-24 (user)",
-  "last_reel": "2026-12-26",
-  "next_due": "2026-12-29",
+  "last_reel": "2026-12-29",
+  "next_due": "2027-01-01",
   "note": "reel task rescheduled to 12-23 12:17 KST (changed 12-18 outside this thread)"
  },
  "cafe": {
