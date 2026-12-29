@@ -767,6 +767,37 @@
     }
    ],
    "note": "1월 평일에 오면 생기는 일 3가지: night swim 23:00, 14시 checkout, 2F BBQ"
+  },
+  {
+   "id": "nye-4things",
+   "dir": "library/carousel/nye-4things/",
+   "slides": 6,
+   "season": "winter",
+   "used": "2026-12-29",
+   "media_id": "pending-cache (posted 2026-12-29T00:52:54Z, Windsor history succeeded)",
+   "sources": [
+    {
+     "src": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2025-08-27_40_pool.jpg",
+     "sha256": "28d0bd34fa91222d20f7423841345a4777984c53b3e64cca6afe2efea72f4fde"
+    },
+    {
+     "src": "casa32-instagram@claude/project-thread-6fvjg3:library/cafe-2f-renewal-2026-12/original/2f_window_bbq_pool.jpg",
+     "sha256": "fc176106b23cbfe93e7b21bbdc76e3e3fe3196fd7a9c53d0a9d625c06fa64847"
+    },
+    {
+     "src": "casa32-instagram@claude/project-thread-6fvjg3:library/cafe-2f-renewal-2026-12/original/bbq_set_with_salad.jpg",
+     "sha256": "f27365571713b7a102e226a364015191e85e63030768c98899841b13e0113a43"
+    },
+    {
+     "src": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2025-10-08_43_pool.jpg",
+     "sha256": "a6e9cd46067ce6eeb0cd11ce66e0769086f87f9fea9533587713967240ec452e"
+    },
+    {
+     "src": "casa32-review-photos:review-photos/yanolja_resort/promo/yanolja_resort_2026-08-06_03_bath.jpg",
+     "sha256": "56981f0278e9d7551d299e63deeaa7dc6116e7badfc5cd354b4f4a3e8d3c2780"
+    }
+   ],
+   "note": "12월 31일에 여기 오면 하는 것 4가지: 2F dinner, chicken BBQ 77,000, night swim 23:00, midnight whirlpool; card new-year first swim 09:00"
   }
  ],
  "reels": [
