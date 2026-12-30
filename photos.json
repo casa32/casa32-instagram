@@ -833,5 +833,14 @@
   "story": "story_text/rp_2nights_left.jpg",
   "story_used": "2026-12-29",
   "media_id": "18088950557381519"
+ },
+ {
+  "id": "raw_nye_table",
+  "desc": "복층 객실 거실·식탁 부감 (raw)",
+  "source": "raw:photos/KakaoTalk_20261113_130502004_18.jpg",
+  "sha256": "a1fc3e22a37ad57e672d17ce549195a43c815d1ea9d740e49f3d3de5d591e226",
+  "story": "story_text/raw_nye_table.jpg",
+  "story_used": "2026-12-30",
+  "media_id": "18068746811636420"
  }
 ]
